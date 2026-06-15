@@ -155,7 +155,19 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="BattleSystem.cpp" />
     <ClCompile Include="BeserkGame.cpp" />
+    <ClCompile Include="Character.cpp" />
+    <ClCompile Include="EnemyBase.cpp" />
+    <ClCompile Include="MapSystem.cpp" />
+    <ClCompile Include="Player.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BattleSystem.h" />
+    <ClInclude Include="Character.h" />
+    <ClInclude Include="EnemyBase.h" />
+    <ClInclude Include="MapSystem.h" />
+    <ClInclude Include="Player.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

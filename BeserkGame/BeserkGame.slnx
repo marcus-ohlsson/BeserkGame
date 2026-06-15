@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="BeserkGame/BeserkGame.vcxproj" />
+  <Project Path="BeserkGame/BeserkGame.vcxproj" Id="fd9ebe9e-ce92-458b-b21f-5bc35d4bb688" />
 </Solution>
