@@ -1,6 +1,6 @@
 #pragma once
 #include "Character.h"
-#include "EnemyBase.h"
+class EnemyBase;
 class Player :
     public Character
 {
@@ -15,6 +15,6 @@ public:
     }
 
     //*** Functions ***
-    
+    void PlayerTurnCombat(EnemyBase& enemy);
 };
 

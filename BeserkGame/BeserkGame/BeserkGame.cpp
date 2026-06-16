@@ -15,10 +15,13 @@ int main()
     Player Hero;
     EnemyBase Enemy;
 
+    Enemy.AttackSpeed = 1;
     MapSystem GameMap(10,10);
 
-    GameMap.DebugPrintMap();
-    
+    BattleSystem Battle(Hero, Enemy);
+
+    Battle.Battle();
+
     /*sf::RenderWindow window(sf::VideoMode({ 800, 800 }), "Window Title");
 
     sf::CircleShape shape(200.f, 100);

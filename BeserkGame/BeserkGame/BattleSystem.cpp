@@ -17,7 +17,7 @@ void BattleSystem::Battle()
 		isSecoundTurn = false;
 		if (enemy.AttackSpeed > player.AttackSpeed) 
 		{
-			player.Attack(enemy);
+			player.PlayerTurnCombat(enemy);
 			enemy.DebugPrintHealth();
 		}
 		else 
@@ -35,7 +35,7 @@ void BattleSystem::Battle()
 	}
 	else
 	{
-		player.Attack(enemy);
+		player.PlayerTurnCombat(enemy);
 		enemy.DebugPrintHealth();
 		isSecoundTurn = true;
 	}
